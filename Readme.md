@@ -19,3 +19,8 @@ El proyecto está organizado de la siguiente manera:
       └── 📂 js
            ├── 📄 colores.js # Lógica de teclado y eventos para 4_colores.html
            └── 📄 script.js  # Lógica de la función pintar# Desafio_funciones
+
+
+Enlace al proyecto
+
+https://wilkenymontero01-hash.github.io/Desafio_funciones/
