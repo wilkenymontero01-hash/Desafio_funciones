@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío 3 - Funciones </title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        
+        .menu-container {
+            display: flex;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn-navigation {
+            display: inline-block;
+            padding: 20px 40px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: #ffffff;
+            background: #3a1e3b;
+            border: 1px solid #553352;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            text-align: center;
+            min-width: 200px;
+        }
+
+        .btn-colors:hover {
+            background: linear-gradient(135deg, #ee48d5 0%, #e556e7 100%);
+            border-color: #161618;
+            transform: translateY(-5px);
+            box-shadow: 0 20px 30px rgba(99, 102, 241, 0.3);
+        }
+
+        .btn-paint:hover {
+            background: linear-gradient(135deg, #dc66d0 0%, #e556e7 100%);
+            border-color: #0f0f0f;
+            transform: translateY(-5px);
+            box-shadow: 0 20px 30px rgba(6, 182, 212, 0.3);
+        }
+
+        .btn-navigation:active {
+            transform: translateY(1px);
+        }
+    </style>
+</head>
+<body class="centrar-pantalla">
+
+    <div class="container" style="text-align: center;">
+        <h2>Desafío 3: Funciones </h2>
+        <p class="subtitle" style="margin-bottom: 20px;">Selecciona una de las secciones interactivas para probar el comportamiento de los eventos en JavaScript.</p>
+        
+        
+        <div class="menu-container">
+            <a href="4_colores.html" class="btn-navigation btn-colors">Ir a 4 Colores</a>
+            <a href="pintar.html" class="btn-navigation btn-paint">Ir a Pintar Elemento</a>
+        </div>
+    </div>
+
+</body>
+</html>
